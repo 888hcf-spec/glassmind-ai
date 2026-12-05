@@ -45,7 +45,7 @@
 
 ## 源码编译
 
-需要一台 Mac（Xcode 16+）：
+需要一台 Mac（Xcode 26+，因为 Liquid Glass 的 `glassEffect` 需要 iOS 26 SDK）：
 
 ```bash
 brew install xcodegen
