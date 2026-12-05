@@ -298,7 +298,7 @@ struct DebateView: View {
                     if message.isUser {
                         Image(systemName: "person.circle.fill")
                             .font(.title3)
-                            .foregroundStyle(.accent)
+                            .foregroundStyle(Color.accentColor)
                     } else if let role = providerStore.roles.first(where: { $0.id == message.agentID }) {
                         AgentAvatar(role: role, size: 32)
                     }
